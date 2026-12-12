@@ -1,5 +1,9 @@
 ## Hi there 👋
-I'm an Industrail Engineering Student
+I'm an Industrial Engineering student with a growing interest in Machine Learning (ML)!
+
+Here, I share my journey in Python and my projects across various fields.
+
+Feel free to contact me through my LinkedIn account (link in bio)!
 <!--
 **sara060285-collab/sara060285-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
